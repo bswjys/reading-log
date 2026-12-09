@@ -1,0 +1,58 @@
+{
+ "app": "reading-log",
+ "version": 1,
+ "books": [
+  {
+   "id": "imp1",
+   "title": "가져온 책 하나",
+   "author": "가져온 저자",
+   "publisher": "가져온 출판사",
+   "cover": "",
+   "media": "paper",
+   "genre": "시·에세이",
+   "finishedAt": "2023-05-01",
+   "rating": 3,
+   "memo": "",
+   "createdAt": "2023-05-01T09:00:00.000Z"
+  },
+  {
+   "id": "imp2",
+   "title": "가져온 책 둘",
+   "author": "가져온 저자",
+   "publisher": "가져온 출판사",
+   "cover": "",
+   "media": "ebook",
+   "genre": "인문·철학",
+   "finishedAt": "2023-06-02",
+   "rating": 4,
+   "memo": "",
+   "createdAt": "2023-06-02T09:00:00.000Z"
+  },
+  {
+   "id": "imp3",
+   "title": "가져온 책 셋",
+   "author": "가져온 저자",
+   "publisher": "가져온 출판사",
+   "cover": "",
+   "media": "audio",
+   "genre": "외국소설",
+   "finishedAt": "2022-01-03",
+   "rating": 5,
+   "memo": "",
+   "createdAt": "2022-01-03T09:00:00.000Z"
+  },
+  {
+   "id": "imp4",
+   "title": "가져온 책 넷",
+   "author": "가져온 저자",
+   "publisher": "가져온 출판사",
+   "cover": "",
+   "media": "paper",
+   "genre": "기타",
+   "finishedAt": "2022-02-04",
+   "rating": 0,
+   "memo": "",
+   "createdAt": "2022-02-04T09:00:00.000Z"
+  }
+ ]
+}
