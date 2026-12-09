@@ -57,6 +57,11 @@ Google Books 연동(모의 응답), 모달 스크롤 잠금, 390×844·1280×800
 2. Settings → Pages → Branch: `main` / `(root)`
 3. `https://bswjys.github.io/reading-log/` 접속 → 사파리 공유 → 홈 화면에 추가
 
+> **2026-12-10 첫 배포 상태** — 자동 배포 도구에 Pages 설정 권한이 없어 `main`을 소스로 잡지 못했고,
+> 대신 같은 내용을 `gh-pages` 브랜치로 올려 GitHub가 그 브랜치를 배포 소스로 잡았습니다(현재 라이브는 `gh-pages`에서 나옴).
+> `main`을 소스로 쓰려면 Settings → Pages에서 Branch를 `main` / `(root)`로 바꿔 Save 하고 `gh-pages` 브랜치를 지우면 됩니다.
+> 바꾸기 전까지는 업데이트할 때 `git push origin main` 뒤에 `git push origin main:gh-pages`도 함께 해 주세요.
+
 ## 보안
 
 - 개인정보·실명을 코드에 넣지 않았습니다. 모든 데이터는 브라우저 안에만 있습니다.
